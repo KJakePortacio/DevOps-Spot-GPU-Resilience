@@ -1,0 +1,6 @@
+docker.io/kindest/node:v1.37.0
+docker.io/library/python:3.12-slim
+docker.io/prom/prometheus:v3.13.5
+docker.io/grafana/grafana:13.3.2
+docker.io/library/redis:8.8.6-trixie
+
