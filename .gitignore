@@ -1,0 +1,17 @@
+data/
+.env
+*.tar
+__pycache__/
+*.pyc
+kubeconfig
+kubeconfig-*
+*.kubeconfig
+.kubeconfig
+.kube/
+*.tmp
+*.part
+*.swp
+*.log
+# Project planning document (not part of the deliverable)
+Spot GPU Resilience: Plan and Deliverables.md
+
