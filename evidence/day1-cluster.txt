@@ -1,0 +1,20 @@
+Captured: 2026-12-30 22:00:51 +0800
+
+kind v0.33.0 go1.26.7 linux/amd64
+Client Version: v1.37.4
+Kustomize Version: v5.8.1
+Docker client/server: 29.10.2 / 29.10.2
+
+Nodes:
+NAME                     STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                   CONTAINER-RUNTIME
+spot-lab-control-plane   Ready    control-plane   82s   v1.37.0   172.19.0.3    <none>        Debian GNU/Linux 13 (trixie)   7.3.11-200.fc44.x86_64 (amd64)   containerd://2.3.4
+spot-lab-worker          Ready    <none>          73s   v1.37.0   172.19.0.2    <none>        Debian GNU/Linux 13 (trixie)   7.3.11-200.fc44.x86_64 (amd64)   containerd://2.3.4
+spot-lab-worker2         Ready    <none>          73s   v1.37.0   172.19.0.4    <none>        Debian GNU/Linux 13 (trixie)   7.3.11-200.fc44.x86_64 (amd64)   containerd://2.3.4
+
+Prometheus pod:
+NAME                         READY   STATUS    RESTARTS   AGE   IP           NODE               NOMINATED NODE   READINESS GATES
+prometheus-9995d6496-zkv2z   1/1     Running   0          72s   10.244.2.3   spot-lab-worker2   <none>           <none>
+
+Smoke pod:
+NAME            READY   STATUS    RESTARTS   AGE   IP           NODE               NOMINATED NODE   READINESS GATES
+smoke-metrics   1/1     Running   0          72s   10.244.2.2   spot-lab-worker2   <none>           <none>
