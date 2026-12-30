@@ -13,5 +13,6 @@ kubeconfig-*
 *.swp
 *.log
 # Project planning document (not part of the deliverable)
-Spot GPU Resilience: Plan and Deliverables.md
+Spot GPU Resilience Plan and Deliverables.md
+
 
